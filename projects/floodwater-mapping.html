@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Floodwater mapping and depth estimation | Hirendra Bista</title>
+<meta name="description" content="Mapping Hurricane Harvey floodwater in Houston from Sentinel-1 radar with machine learning.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/floodwater-mapping.html">
+<meta property="og:title" content="Floodwater mapping and depth estimation | Hirendra Bista">
+<meta property="og:description" content="Mapping Hurricane Harvey floodwater in Houston from Sentinel-1 radar with machine learning.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/floodwater-mapping.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#projects">All projects</a><h1>Floodwater mapping and depth estimation</h1><p class="lead">My master&#x27;s thesis maps floodwater in the Houston area from satellite radar and estimates how deep it was, using Hurricane Harvey in 2017 as the test case.</p><div class="btns"><a class="btn" href="https://survey123.arcgis.com/share/775e459d26b8414696610813f80d4210">Field survey form (Survey123)</a></div></div>
+<div class="wrap"><figure class="shot"><img src="../assets/img/thesis-masks.webp" width="1500" height="1082" alt="Water masks from three models at two gage stations on August 30, 2017"><figcaption>Water classified by each model at two gage stations at peak flood.</figcaption></figure></div>
+<div class="wrap body"><div><section><h2>The problem</h2><p>Clouds hide the ground during a storm, so optical imagery is least useful when responders need it most. Radar sees through cloud, but built-up areas make water hard to separate from other surfaces.</p></section>
+<section><h2>What I did</h2><ul><li>Processed Sentinel-1 scenes from before, during and after the flood.</li><li>Tested radar, texture and terrain features and checked how strongly they overlap.</li><li>Compared an unsupervised Otsu threshold with three supervised models: Random Forest, SVM and XGBoost.</li><li>Combined the water extent with elevation data to estimate depth, then checked it against USGS gages.</li></ul></section>
+<section><h2>What I found</h2><ul><li>XGBoost reached 92.4% overall accuracy (Kappa 0.80) and Random Forest 92.2% (0.79). SVM reached 89.4% (0.73).</li><li>The unsupervised method reached about 88% (0.76) at peak flooding.</li><li>At the peak on August 30, estimated depth tracked gage readings closely, with R² of 0.86 across six stations.</li></ul></section>
+<section><h2>Limits</h2><p>The depth estimates held up at peak flood only. On August 18 and September 11 the relationship was weak and not statistically significant, and six gages is a small sample. Radar backscatter alone was a poor predictor of depth.</p></section>
+</div><aside><dl class="facts"><dt>Role</dt><dd>Sole author, M.S. thesis, University of North Texas</dd><dt>Study area</dt><dd>Houston area, Harris County, Texas</dd><dt>Data</dt><dd>Sentinel-1 radar, LiDAR elevation, USGS stream gages</dd><dt>Tools</dt><dd>ArcGIS Pro, Google Earth Engine, SNAP, Python</dd><dt>Presented at</dt><dd>AAG Annual Meeting 2026; NCTCOG Regional GIS Meeting 2026</dd></dl></aside></div>
+<div class="wrap gallery"><figure class="shot"><a href="../assets/img/thesis-agreement.webp"><img src="../assets/img/thesis-agreement.webp" width="1500" height="1017" alt="Maps of how many models agree on water at six gage stations" loading="lazy"></a><figcaption>Where one, two or all three models agree on water.</figcaption></figure>
+<figure class="shot"><a href="../assets/img/thesis-confusion.webp"><img src="../assets/img/thesis-confusion.webp" width="1600" height="659" alt="Confusion matrices for Random Forest, SVM and XGBoost" loading="lazy"></a><figcaption>Confusion matrices for the three supervised models.</figcaption></figure>
+<figure class="shot"><a href="../assets/img/thesis-depth.webp"><img src="../assets/img/thesis-depth.webp" width="1600" height="687" alt="Estimated depth plotted against gage depth on three dates" loading="lazy"></a><figcaption>Estimated depth against USGS gage depth on three dates.</figcaption></figure>
+</div>
+<div class="wrap next"><a href="../index.html#projects">All projects</a><a href="out-of-reach.html">Next: Out of Reach: access to services in DC</a></div>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hirendra Bista | GIS Geospatial Analyst and Environmental Scientist</title>
+<meta name="description" content="Portfolio of Hirendra Bista, GISP-E: flood mapping, web GIS, spatial databases and remote sensing. Denton, TX. Open to relocation or remote work.">
+<link rel="canonical" href="https://streeter-phelps.github.io/">
+<meta property="og:title" content="Hirendra Bista | GIS Geospatial Analyst and Environmental Scientist">
+<meta property="og:description" content="Portfolio of Hirendra Bista, GISP-E: flood mapping, web GIS, spatial databases and remote sensing. Denton, TX. Open to relocation or remote work.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+<script type="module" src="assets/map.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hirendra Bista", "jobTitle": "GIS Geospatial Analyst and Environmental Scientist", "url": "https://streeter-phelps.github.io/", "email": "mailto:hirenbista@gmail.com", "sameAs": ["https://www.linkedin.com/in/hirenbista/", "https://github.com/streeter-phelps"], "address": {"@type": "PostalAddress", "addressLocality": "Denton", "addressRegion": "TX"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="./">Hirendra Bista</a>
+<a href="index.html#projects">Projects</a>
+<a href="index.html#experience">Experience</a>
+<a href="index.html#skills">Skills</a>
+<a href="index.html#contact">Contact</a>
+<a class="cv" href="assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<section class="hero"><div class="intro">
+<div class="who"><img src="assets/img/headshot.webp" width="480" height="491" alt="Portrait of Hirendra Bista"><div><strong>Hirendra Bista</strong><span>GISP-E, M.S. Geography</span></div></div>
+<h1>GIS Geospatial Analyst and Environmental Scientist</h1>
+<p class="lead">I turn field, utility and satellite data into maps, databases and web apps that people can act on. My 4+ years of experience span city government, environmental consulting and university research.</p>
+<p class="open">Denton, TX. Open to relocation or remote work.</p>
+<div class="btns"><a class="btn main" href="mailto:hirenbista@gmail.com">Email me</a><a class="btn" href="assets/Hirendra_Bista_Resume.pdf">Resume</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div>
+<div class="mapbox"><p>Select a project on the map</p><div id="map" role="region" aria-label="Map of project locations. The same projects are listed below."></div></div></section>
+
+<div id="projects"></div>
+<section class="feature band"><div class="wrap"><div>
+<h2>Mapping Harvey's floodwater from space</h2>
+<p>For my master's thesis I mapped flooding in Houston from Sentinel-1 radar, compared four classification methods and estimated water depth.</p>
+<div class="nums"><div><b>92.4%</b>overall accuracy for the best model, XGBoost</div><div><b>0.86</b>R² against six USGS gages at peak flood</div></div>
+<p class="tools">Sentinel-1, Google Earth Engine, SNAP, Python, ArcGIS Pro</p>
+<a class="btn" href="projects/floodwater-mapping.html">Read the project</a>
+</div><a href="projects/floodwater-mapping.html"><img src="assets/img/thesis-masks.webp" width="1500" height="1082" alt="Water masks from three models at two gage stations on August 30, 2017" loading="lazy"></a></div></section>
+
+<section class="band"><div class="wrap"><div class="head"><h2>Featured projects</h2></div>
+<div class="grid">
+<article class="card"><div class="pic"><img src="assets/img/reach.webp" width="1440" height="900" alt="Network-based walking and driving access to groceries, hospitals and parks in Washington, DC." loading="lazy"></div><h3><a href="projects/out-of-reach.html">Out of Reach: access to services in DC</a></h3><p>26% of Washington, DC residents live more than a 15-minute walk from a grocery store. In Ward 7 it is 69%.</p><p class="tools">Network analysis, GeoPandas, MapLibre</p></article>
+<article class="card"><div class="pic"><img src="assets/img/pipeline.webp" width="1120" height="1320" alt="An automated pipeline that checks, repairs and loads seven public DC datasets into PostGIS every day." loading="lazy"></div><h3><a href="projects/dc-geodata-pipeline.html">DC geodata pipeline</a></h3><p>Checks and loads seven public datasets into PostGIS every day. One run found and repaired 13 invalid polygons in 22,982 records.</p><p class="tools">PostGIS, Python, Docker, GitHub Actions</p></article>
+<article class="card"><div class="pic"><img src="assets/img/milton.webp" width="1440" height="900" alt="ArcGIS dashboard and web maps of hurricane risk, flood zones and critical facilities in Hillsborough County, Florida." loading="lazy"></div><h3><a href="projects/hurricane-milton.html">Hurricane Milton risk mapping</a></h3><p>A dashboard and web maps showing which hospitals, schools and fire stations sit in high-risk zones around Tampa. Team project.</p><p class="tools">ArcGIS Dashboards, Instant Apps, ArcGIS Pro</p></article>
+<article class="card"><div class="pic"><img src="assets/img/austin-ndvi.webp" width="1400" height="1322" alt="Remote sensing of urban growth and vegetation health in Austin, Texas, from 2015 to 2024." loading="lazy"></div><h3><a href="projects/austin-land-cover.html">Land cover change in Austin</a></h3><p>Medium-intensity development grew by 29.8% between 2015 and 2024, while shrubland shrank by 16%.</p><p class="tools">Landsat 8, NLCD, ArcGIS Pro</p></article>
+</div></div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap"><div class="grid">
+<article class="card"><div class="pic"><img src="assets/img/denton.webp" width="1440" height="900" alt="ArcGIS web app and dashboard of FEMA flood zones and community facilities in Denton County, Texas." loading="lazy"></div><h3><a href="projects/denton-flood-risk.html">Flood risk in Denton County</a></h3><p>A web app and dashboard that place FEMA flood zones beside schools, parks, railroads and population.</p><p class="tools">ArcGIS Online, Dashboards, Instant Apps</p></article>
+<div><h3>Other data science work</h3>
+<p style="margin-top:12px"><a href="https://github.com/streeter-phelps/Fraud-Detection/blob/main/Fraud%20Detection.ipynb">Fraud detection</a>: found rare fraudulent payments with XGBoost and explained the results with SHAP.</p>
+<p><a href="https://github.com/streeter-phelps/Fundraising-Strategy-with-Predictive-Analytics/blob/main/Fundraising%20Strategy%20with%20Predictive%20Analytics.ipynb">Nonprofit fundraising</a>: predicted who is likely to donate and how much, to choose who should get a mailing.</p>
+<p><a href="https://www.arcgis.com/apps/dashboards/bfe00b3573294594859a99dfc2b4f30e">Coral bleaching dashboard</a>: shows NOAA reef heat stress, built in Esri's GIS for Climate Action course.</p></div>
+</div></div></section>
+
+<section class="practice band"><div class="wrap"><div class="head"><h2>Coursework and guided practice</h2><p>Shorter exercises that show the range of tools I use.</p></div>
+<div class="small">
+<article class="card"><div class="pic"><img src="assets/img/lidar.webp" width="1440" height="870" alt="3D building models in Copenhagen" loading="lazy"></div><h3><a href="projects/lidar-buildings.html">3D buildings from LiDAR</a></h3><p>Classified 8.1 million points and extracted 3D buildings in Copenhagen. Esri tutorial.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-parcel.webp" width="900" height="697" alt="Parcel fabric of Naperville in ArcGIS Pro" loading="lazy"></div><h3>Parcel split in a parcel fabric</h3><p>Turned a legal split document into validated parcels in Naperville, Illinois. Esri training.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-sydney.webp" width="900" height="699" alt="Sydney bicycle parking and permit areas" loading="lazy"></div><h3><a href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=55ecec53af8143a7ad8d438ff1fbe73e">Topology rules for bike data</a></h3><p>Found and fixed overlaps and misplaced points in Sydney cycling data. Esri tutorial.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-valmeyer.webp" width="900" height="680" alt="Old and new Valmeyer parcels" loading="lazy"></div><h3><a href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=ac99bc5fed0144fab8ae8f00cc1358c4">Relocating Valmeyer, Illinois</a></h3><p>Updated parcels, slope and roads for a town moved off the floodplain. UC Davis coursework.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-murrelet.webp" width="900" height="699" alt="Habitat suitability in the Navarro River watershed" loading="lazy"></div><h3><a href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=3c185384867b438db5235db35c5a7283">Marbled murrelet habitat</a></h3><p>Combined slope, aspect, elevation, coast distance and old-growth forest in California. Practice exercise.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-solar.webp" width="900" height="694" alt="Solar radiation on Glover Park rooftops" loading="lazy"></div><h3>Rooftop solar potential</h3><p>Modeled yearly sunlight on rooftops in Glover Park, Washington, DC. Esri tutorial.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-routes.webp" width="900" height="613" alt="Delivery stops by route around Christchurch" loading="lazy"></div><h3>Delivery route optimization</h3><p>Planned last-mile routes with vehicle limits in Canterbury, New Zealand. Practice exercise.</p></article>
+<article class="card"><div class="pic"><img src="assets/img/t-la.webp" width="900" height="563" alt="Dashboard of Los Angeles health care facilities" loading="lazy"></div><h3><a href="https://unorthtexas.maps.arcgis.com/apps/dashboards/d426a9823af3473f9c9068b7a0ff376b">Los Angeles health care dashboard</a></h3><p>A dashboard of facilities by type that updates as the map moves. Practice exercise.</p></article>
+</div></div></section>
+
+<section class="band" id="experience"><div class="wrap"><div class="head"><h2>Experience</h2></div>
+<article class="job"><div><h3>GIS Intern</h3><p>City of Keller, Texas<br>Jun 2025 – Aug 2025</p></div><ul><li>Cut manual quality control time by 60% by automating checks of water and sewer lines with ArcPy and ModelBuilder.</li><li>Collected 460+ assets with GPS, Field Maps and QuickCapture and added them to the geodatabase.</li><li>Maintained water, sewer, manhole, guardrail and parcel data from engineering and as-built drawings.</li><li>Updated parcels, easements and rights-of-way in Parcel Fabric from deeds and survey plans, using COGO Traverse.</li><li>Built dashboards and Experience Builder apps from service call data, and georeferenced 15+ engineering plans.</li></ul></article>
+<article class="job"><div><h3>Graduate Teaching Assistant</h3><p>University of North Texas, Denton<br>Aug 2024 – May 2026</p></div><ul><li>Taught GIS labs to 350+ students: spatial analysis, interpolation, cartography and image classification.</li><li>Fixed projection, software and data problems in GIS and Earth Science labs.</li><li>Prepared spatial data and maps for faculty publications and presentations.</li></ul></article>
+<article class="job"><div><h3>Field Volunteer</h3><p>Lewisville Lake Environmental Learning Area and UNT<br>Feb 2025 – Apr 2026</p></div><ul><li>Flew drone surveys, set ground control points and collected GNSS data.</li><li>Checked drone and satellite data in Field Maps and Drone2Map before it entered the geodatabase.</li></ul></article>
+<article class="job"><div><h3>Geospatial Analyst</h3><p>Kathmandu University, Nepal<br>Jan 2021 – Feb 2024</p></div><ul><li>Modeled watersheds, terrain and land cover from elevation data and Landsat imagery to help identify flood hazards.</li><li>Ran overlay, proximity and visibility analysis for route planning and site selection.</li><li>Designed geodatabases and automated geoprocessing and quality control.</li></ul></article>
+<article class="job"><div><h3>Environmental Specialist</h3><p>SARP Engineering, Nepal<br>Aug 2019 – Dec 2020</p></div><ul><li>Supported environmental impact assessments for 5+ construction projects, cutting permit approval delays by 20%.</li><li>Sampled soil and groundwater and used the results in site suitability models.</li><li>Produced site plans, topographic maps and as-built drawings.</li></ul></article>
+</div></section>
+
+<section class="band" id="skills" style="padding-top:0"><div class="wrap"><div class="head"><h2>Skills</h2></div><dl class="skills">
+<div><dt>Mapping and analysis</dt><dd>ArcGIS Pro, ArcGIS Online, QGIS, ArcMap, spatial analysis, cartography, georeferencing, suitability, terrain and flood risk analysis</dd></div>
+<div><dt>Data management</dt><dd>Enterprise and file geodatabases, versioned editing, topology, Utility Network, Parcel Fabric, PostGIS, metadata, ETL, QA/QC</dd></div>
+<div><dt>Programming</dt><dd>Python (ArcPy, GeoPandas, NumPy, SciPy), SQL, R, Arcade, ModelBuilder, ArcGIS API for Python, Google Earth Engine</dd></div>
+<div><dt>Remote sensing</dt><dd>Sentinel-1, Landsat, LiDAR, SNAP, image classification, vegetation indices, change detection, machine learning</dd></div>
+<div><dt>Web GIS</dt><dd>Dashboards, Experience Builder, StoryMaps, Instant Apps, Survey123</dd></div>
+<div><dt>Field and CAD</dt><dd>GPS/GNSS, Field Maps, QuickCapture, drone mapping, Drone2Map, ground control points, AutoCAD data conversion</dd></div>
+</dl></div></section>
+
+<section class="research band"><div class="wrap two"><div><h2 style="margin-bottom:22px">Environmental research</h2>
+<p>In Nepal I studied how Himalayan lichens record nitrogen and metal pollution, from field sampling to published results.</p>
+<ul class="pubs">
+<li>Pradhan, S. P., <strong>Bista, H.</strong>, et al. (2026). <a href="https://doi.org/10.1016/j.ecoenv.2026.119795">Contrasting physico-chemical responses in Himalayan lichens as indicators of nitrogen and heavy metals stress</a>. <em>Ecotoxicology and Environmental Safety</em>, 310.</li>
+<li>Pradhan, S. P., Lamsal, B., Baniya, C. B., <strong>Bista, H.</strong>, et al. (2025). <a href="https://doi.org/10.1016/j.heliyon.2025.e43089">A comprehensive review on ecological and bio-chemical significance of <em>Hypotrachyna</em> subg. <em>Everniastrum</em></a>. <em>Heliyon</em>, 11(10).</li>
+<li>Pradhan, S. P., <strong>Bista, H.</strong>, et al. (2025). <a href="https://doi.org/10.1155/joch/6482278">Nitrogen and metal ions accumulation in two sensitive Himalayan lichens from Western Nepal</a>. <em>Journal of Chemistry</em>.</li></ul>
+<p>I have also presented at the AAG Annual Meeting, the NCTCOG Regional GIS Meeting, SWAAG and the Global Nitrogen Conference.</p></div>
+<figure><img src="assets/img/field.webp" width="1400" height="946" alt="Field team of six people in the Himalayan foothills of Nepal" loading="lazy"><figcaption>Field team near Shey Phoksundo Lake, Nepal, above 3,800 m.</figcaption></figure></div></section>
+
+<section class="band"><div class="wrap two"><div><h2 class="sub">Education</h2>
+<p><strong>M.S. in Geography</strong>, GIS Certificate and Data Analytics<br>University of North Texas, 2024 – 2026</p>
+<p><strong>B.S. in Environmental Science</strong><br>Kathmandu University, Nepal, 2017 – 2022</p>
+<p>James T. Rhea Scholarship and Graduate Student Travel Award, UNT</p></div>
+<div><h2 class="sub">Certifications</h2><ul>
+<li>Emerging GIS Professional (GISP-E), GIS Certification Institute</li>
+<li>Graduate GIS Certificate, University of North Texas</li>
+<li>GIS Data Formats, Design and Quality, UC Davis</li>
+<li>Learning ArcGIS Python Scripting, LinkedIn Learning</li>
+<li>Cartography, GIS for Climate Action, and Spatial Data Science, Esri MOOCs</li></ul>
+<p style="margin-top:1em">Member of the American Association of Geographers and Esri Young Professionals Network.</p></div></div></section>
+
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Land cover and vegetation change in Austin, 2015 to 2024 | Hirendra Bista</title>
+<meta name="description" content="Remote sensing of urban growth and vegetation health in Austin, Texas, from 2015 to 2024.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/austin-land-cover.html">
+<meta property="og:title" content="Land cover and vegetation change in Austin, 2015 to 2024 | Hirendra Bista">
+<meta property="og:description" content="Remote sensing of urban growth and vegetation health in Austin, Texas, from 2015 to 2024.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/austin-land-cover.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#projects">All projects</a><h1>Land cover and vegetation change in Austin, 2015 to 2024</h1><p class="lead">A remote sensing study of how fast growth changed Austin&#x27;s land cover and vegetation health over nine years.</p><div class="btns"><a class="btn" href="https://storymaps.arcgis.com/stories/2ba9411dce67462ebb09eb44bfdf00cc">Full StoryMap</a></div></div>
+<div class="wrap"><figure class="shot"><img src="../assets/img/austin-ndvi.webp" width="1400" height="1322" alt="Map of NDVI change in Austin from 2015 to 2024"><figcaption>Change in NDVI, 2015 to 2024.</figcaption></figure></div>
+<div class="wrap body"><div><section><h2>The question</h2><p>Austin is one of the fastest-growing US cities. Where did development replace vegetation, and how healthy is what remains?</p></section>
+<section><h2>What I did</h2><ul><li>Masked clouds, scaled reflectance and clipped two Landsat scenes to the city.</li><li>Classified the 2015 scene with supervised and unsupervised methods and assessed the accuracy of both.</li><li>Mapped change in three vegetation indices and summarized it by 15 NLCD land cover classes.</li></ul></section>
+<section><h2>What I found</h2><ul><li>Medium-intensity development grew by 29.8% in area.</li><li>Shrubland fell by 16.0%, mixed forest by 11.8% and grassland by 11.4%.</li><li>Supervised classification reached 75% overall accuracy (Kappa 0.66), against 56% (0.41) for unsupervised.</li></ul></section>
+<section><h2>Limits</h2><p>Bare land was hard to separate from pavement and construction sites at 30 m resolution. The index comparison uses one scene per year, so weather differences between the two dates also play a part.</p></section>
+</div><aside><dl class="facts"><dt>Role</dt><dd>Sole author</dd><dt>Study area</dt><dd>City of Austin, Texas</dd><dt>Data</dt><dd>Landsat 8 surface reflectance, NLCD 2015 and 2024</dd><dt>Tools</dt><dd>ArcGIS Pro, Python</dd><dt>Methods</dt><dd>Maximum likelihood and ISO cluster classification, NDVI, EVI, SAVI, zonal statistics</dd></dl></aside></div>
+<div class="wrap gallery"><figure class="shot"><a href="../assets/img/austin-change.webp"><img src="../assets/img/austin-change.webp" width="1500" height="1107" alt="Bar chart of land cover area change by class" loading="lazy"></a><figcaption>Area change by NLCD class.</figcaption></figure>
+<figure class="shot"><a href="../assets/img/austin-lulc.webp"><img src="../assets/img/austin-lulc.webp" width="1500" height="971" alt="Unsupervised and supervised land cover maps of Austin side by side" loading="lazy"></a><figcaption>Unsupervised and supervised land cover, 2015.</figcaption></figure>
+<figure class="shot"><a href="../assets/img/austin-accuracy.webp"><img src="../assets/img/austin-accuracy.webp" width="1400" height="936" alt="Bar chart comparing accuracy of two classification methods" loading="lazy"></a><figcaption>Accuracy of the two methods.</figcaption></figure>
+</div>
+<div class="wrap next"><a href="../index.html#projects">All projects</a><a href="denton-flood-risk.html">Next: Flood risk in Denton County</a></div>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

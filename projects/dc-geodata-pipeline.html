@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DC geodata pipeline: daily quality control in PostGIS | Hirendra Bista</title>
+<meta name="description" content="An automated pipeline that checks, repairs and loads seven public DC datasets into PostGIS every day.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/dc-geodata-pipeline.html">
+<meta property="og:title" content="DC geodata pipeline: daily quality control in PostGIS | Hirendra Bista">
+<meta property="og:description" content="An automated pipeline that checks, repairs and loads seven public DC datasets into PostGIS every day.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/dc-geodata-pipeline.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#projects">All projects</a><h1>DC geodata pipeline: daily quality control in PostGIS</h1><p class="lead">An automated pipeline that pulls seven public Washington, DC datasets every day, repairs geometry and projection errors, and reports on their quality.</p><div class="btns"><a class="btn" href="https://streeter-phelps.github.io/GeoDataPipeline/">Live quality report</a><a class="btn" href="https://github.com/streeter-phelps/GeoDataPipeline">Code on GitHub</a></div></div>
+<div class="wrap"><div class="live"><img src="../assets/img/pipeline.webp" width="1120" height="1320" alt="DC geodata quality report, preview"><button class="btn main" type="button" data-src="https://streeter-phelps.github.io/GeoDataPipeline/" data-title="DC geodata quality report">Open the live report</button></div></div>
+<div class="wrap body"><div><section><h2>The problem</h2><p>Public GIS layers arrive in different projections, with invalid shapes and gaps. Loading them unchecked passes those errors on to every map and query that follows.</p></section>
+<section><h2>How it works</h2><ul><li>Downloads from ArcGIS REST services and confirms each download is complete.</li><li>Reprojects everything to Maryland State Plane (EPSG:26985), repairs geometry and rejects duplicates.</li><li>Tests each batch inside PostGIS before it is committed. A failed batch is rolled back and the last good version stays.</li></ul></section>
+<section><h2>What one run found</h2><ul><li>13 invalid polygons in zoning and subwatersheds, all repaired without changing their area.</li><li>A shift of about 1 metre in the city's Web Mercator services compared with the State Plane source.</li><li>33 overlapping subwatershed pairs covering 66 hectares.</li><li>2 crime incidents located outside the ward they are labelled with.</li></ul><p>Figures are from the run on December 28, 2026, with 22,982 records.</p></section>
+<section><h2>Limits</h2><p>Repairs make geometry valid, not necessarily correct, and the source data is not changed.</p></section>
+</div><aside><dl class="facts"><dt>Role</dt><dd>Independent project</dd><dt>Data</dt><dd>DC Open Data and Census TIGERweb: wards, zoning, subwatersheds, tracts, crime, permits, 311</dd><dt>Tools</dt><dd>Python, PostGIS, SQL, ArcGIS REST, Docker, GitHub Actions</dd><dt>Schedule</dt><dd>Runs daily and publishes its own report</dd></dl></aside></div>
+<div class="wrap next"><a href="../index.html#projects">All projects</a><a href="hurricane-milton.html">Next: Hurricane Milton risk mapping</a></div>
+<script src="../assets/live.js" defer></script>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

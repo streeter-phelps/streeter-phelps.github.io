@@ -2,7 +2,7 @@
 
 **[View the live portfolio](https://streeter-phelps.github.io)**
 
-GIS portfolio of Hirendra Bista. Plain HTML, CSS and JavaScript with no build step.
+GIS portfolio of Hirendra Bista.
 
 - `index.html`: home page
 - `projects/`: one page per featured project

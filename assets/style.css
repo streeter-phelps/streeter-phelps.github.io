@@ -27,11 +27,11 @@ ul{margin:0;padding-left:1.15em}li{margin-bottom:.45em;max-width:72ch}
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(720px,calc(100vh - 62px))}
-.intro{padding:clamp(28px,4vw,56px) clamp(24px,3.5vw,56px) clamp(28px,4vw,56px) max(calc((100vw - 1240px)/2),clamp(16px,4vw,48px));align-self:center}
+.intro{padding:clamp(28px,4vw,56px) clamp(24px,3.5vw,56px) clamp(28px,4vw,56px) max(calc((100vw - 1240px)/2),clamp(16px,4vw,48px));align-self:center;container-type:inline-size}
 .who{display:flex;align-items:center;gap:22px;margin-bottom:20px}
 .who img{flex:none;width:clamp(116px,11vw,148px);height:clamp(116px,11vw,148px);border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--sky);border:1px solid var(--line)}
 .who strong{display:block;font-size:clamp(28px,3vw,38px);line-height:1.12;font-weight:750;letter-spacing:-.015em;margin-bottom:6px}.who span{color:var(--soft);font-size:17px}
-.intro h1{font-size:clamp(22px,2.1vw,28px);line-height:1.22;font-weight:680}
+.intro h1{font-size:clamp(12px,4.5cqw,24px);white-space:nowrap;line-height:1.22;font-weight:680}
 .bio{margin:16px 0 18px;color:var(--soft);font-size:16px;line-height:1.55}.bio p{margin-bottom:.8em}
 .open{font-weight:650;margin-bottom:24px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}

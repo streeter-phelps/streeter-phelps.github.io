@@ -63,6 +63,8 @@ ul{margin:0;padding-left:1.15em}li{margin-bottom:.45em;max-width:72ch}
 .card h3{margin:18px 0 8px}.card h3 a{color:var(--ink);text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0}.card:hover h3 a{color:var(--water)}
 .card p{margin-bottom:8px}
 .tools{font-size:15px;color:var(--soft)}
+.go{display:inline-block;color:var(--water);font-weight:650;font-size:16px;text-decoration:underline;text-underline-offset:3px}
+.card:hover .go{color:var(--deep)}
 .card img[src*="pipeline"]{object-position:bottom}
 .practice{background:var(--sky)}
 .small{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}

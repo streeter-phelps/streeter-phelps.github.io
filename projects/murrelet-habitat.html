@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habitat Suitability Analysis of Marbled Murrelet | Hirendra Bista</title>
+<meta name="description" content="Suitability analysis of marbled murrelet nesting habitat in the Navarro River watershed, California.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/murrelet-habitat.html">
+<meta property="og:title" content="Habitat Suitability Analysis of Marbled Murrelet | Hirendra Bista">
+<meta property="og:description" content="Suitability analysis of marbled murrelet nesting habitat in the Navarro River watershed, California.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/murrelet-habitat.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#projects">All projects</a><h1>Habitat Suitability Analysis of Marbled Murrelet</h1><p class="lead">Suitability analysis to determine the suitable nesting locations of the rare marbled murrelet (Brachyramphus marmoratus) in the Navarro River watershed, California.</p><div class="btns"><a class="btn" href="https://www.arcgis.com/home/item.html?id=3c185384867b438db5235db35c5a7283#overview">View on ArcGIS Online</a></div></div>
+<div class="wrap"><div class="live"><img src="../assets/img/murrelet.webp" width="1440" height="900" alt="Marbled murrelet habitat suitability web map, preview"><button class="btn main" type="button" data-src="https://www.arcgis.com/apps/mapviewer/index.html?webmap=3c185384867b438db5235db35c5a7283&amp;center=-123.60,39.15&amp;level=12" data-title="Marbled murrelet habitat suitability web map">Open the live map</button></div></div>
+<div class="wrap body"><div><section><h2>What the bird needs</h2><ul><li>Old-growth forest</li><li>Slope greater than 20 degrees</li><li>West-facing aspect, between 225 and 315 degrees</li><li>Elevation between 50 and 250 meters</li><li>Within 35 kilometers of the ocean</li></ul></section>
+<section><h2>What I did</h2><ul><li>Matched the projection, extent, cell size and mask of every layer to the elevation model.</li><li>Created slope, aspect and hillshade layers with Spatial Analyst.</li><li>Turned each requirement into a suitable or unsuitable layer with Raster Calculator.</li><li>Combined all five, so a cell counts as habitat only where every requirement is met.</li></ul></section>
+<section><h2>What it shows</h2><p>Only small, scattered patches of the watershed meet all five requirements. They appear in blue on the map, so zoom in to see them.</p></section>
+<section><h2>Limits</h2><p>The model gives a yes or no answer rather than degrees of suitability, and a 10 m elevation model can miss small terrain features. Results would need checking in the field.</p></section>
+</div><aside><dl class="facts"><dt>Type</dt><dd>Coursework, adapted from a UC Davis exercise by Nick Santos</dd><dt>Study area</dt><dd>Navarro River watershed, Mendocino County, California</dd><dt>Data</dt><dd>10 m elevation model, distance to coast, old-growth forest</dd><dt>Tools</dt><dd>ArcGIS Pro, Spatial Analyst (Slope, Aspect, Hillshade, Raster Calculator), ArcGIS Online</dd></dl></aside></div>
+<div class="wrap gallery"><figure class="shot"><a href="../assets/img/murrelet-close.webp"><img src="../assets/img/murrelet-close.webp" width="994" height="770" alt="Close-up of elevation map with small blue patches of suitable murrelet habitat" loading="lazy"></a><figcaption>Close-up of suitable habitat, shown in blue, over elevation.</figcaption></figure>
+</div>
+<div class="wrap next"><a href="../index.html#projects">All projects</a><a href="floodwater-mapping.html">Next: Floodwater mapping and depth estimation</a></div>
+<script src="../assets/live.js" defer></script>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

@@ -100,9 +100,7 @@ ul{margin:0;padding-left:1.15em}li{margin-bottom:.45em;max-width:72ch}
 .zoom .btn{display:flex;margin-left:auto}
 .contact{background:var(--deep);color:#fff}
 .contact p{color:#dbe8f2;font-size:19px}.contact h2{margin-bottom:16px}
-.contact .mail{display:inline-block;color:#fff;font-size:clamp(18px,1.8vw,22px);font-weight:600;margin:6px 0 28px;text-decoration-thickness:1px;text-underline-offset:6px;overflow-wrap:anywhere}
-.contact .mail:hover{color:#a9cbe6}
-.social{display:flex;gap:28px}
+.social{display:flex;gap:28px;margin-top:30px}
 .social a{display:grid;justify-items:center;gap:10px;color:#dbe8f2;font-size:15px;text-decoration:none}
 .social svg{box-sizing:border-box;overflow:visible;width:52px;height:52px;padding:14px;border-radius:50%;border:1.5px solid #ffffff80;fill:#fff;transition:background .2s,fill .2s}
 .social a:hover{color:#fff}.social a:hover svg{background:#fff;fill:var(--deep)}

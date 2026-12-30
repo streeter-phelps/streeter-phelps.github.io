@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fraud detection in financial transactions | Hirendra Bista</title>
+<meta name="description" content="Comparing four fraud detection models on 50,000 transactions, and checking whether the best score held up.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/fraud-detection.html">
+<meta property="og:title" content="Fraud detection in financial transactions | Hirendra Bista">
+<meta property="og:description" content="Comparing four fraud detection models on 50,000 transactions, and checking whether the best score held up.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/fraud-detection.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#data-projects">All projects</a><h1>Fraud detection in financial transactions</h1><p class="lead">Four models compared on 50,000 transactions, and a check that showed the best score was too good to be true.</p><div class="btns"><a class="btn" href="https://github.com/streeter-phelps/Fraud-Detection-in-Financial-Transactions/blob/main/Fraud%20Detection.ipynb">Notebook on GitHub</a></div></div>
+<div class="wrap"><figure class="shot"><img src="../assets/img/fraud-roc.webp" width="1500" height="937" alt="ROC curves for the same model tested two ways: 0.84 when oversampled before the split, 0.51 when split first"><figcaption>The same XGBoost model, tested two ways.</figcaption></figure></div>
+<div class="wrap body"><div><section><h2>The problem</h2><p>Only 4.9% of the transactions were fraudulent. A model that never flags anything would be 95% accurate and catch no fraud, so accuracy alone says little.</p></section>
+<section><h2>What I did</h2><ul><li>Removed 1,000 duplicate records, filled missing values and encoded transaction type, device, location and payment method.</li><li>Used SMOTE to add synthetic fraud cases, because real ones were rare.</li><li>Compared logistic regression, decision tree, random forest and XGBoost.</li><li>Lowered the decision threshold to 0.2, since a missed fraud costs more than a false alarm.</li></ul></section>
+<section><h2>What I found</h2><ul><li>XGBoost ranked best, with a ROC AUC of about 0.84.</li><li>That score did not hold up. The synthetic cases were added before the data was split, so the test set contained them too.</li><li>With the split done first and testing on real transactions only, ROC AUC fell to 0.51, close to random guessing.</li><li>Fraud rates are nearly flat across transaction types, from 4.7% to 5.1%, so these fields carry little signal.</li></ul></section>
+<section><h2>Limits</h2><p>This model is not ready to use. The notebook still shows the original evaluation. Better results would need richer data, such as merchant details, exact timestamps and each customer's usual behavior.</p></section>
+</div><aside><dl class="facts"><dt>Data</dt><dd>51,000 transaction records, 50,000 after removing duplicates</dd><dt>Tools</dt><dd>Python, pandas, scikit-learn, imbalanced-learn, XGBoost</dd><dt>Methods</dt><dd>SMOTE, mutual information, threshold tuning, ROC AUC, precision and recall</dd></dl></aside></div>
+<div class="wrap gallery"><figure class="shot"><a href="../assets/img/fraud-types.webp"><img src="../assets/img/fraud-types.webp" width="1500" height="937" alt="Bar chart of fraud rate by transaction type, all between 4.7% and 5.1%" loading="lazy"></a><figcaption>Fraud rate by transaction type.</figcaption></figure>
+</div>
+<div class="wrap next"><a href="../index.html#data-projects">All projects</a><a href="nonprofit-fundraising.html">Next: Predictive analytics for nonprofit fundraising</a></div>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

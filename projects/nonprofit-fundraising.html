@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Predictive analytics for nonprofit fundraising | Hirendra Bista</title>
+<meta name="description" content="Two models that predict who will donate and how much, to choose who should get a fundraising letter.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/nonprofit-fundraising.html">
+<meta property="og:title" content="Predictive analytics for nonprofit fundraising | Hirendra Bista">
+<meta property="og:description" content="Two models that predict who will donate and how much, to choose who should get a fundraising letter.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/nonprofit-fundraising.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#data-projects">All projects</a><h1>Predictive analytics for nonprofit fundraising</h1><p class="lead">Two models that predict who is likely to donate and how much, so a nonprofit can mail the people most worth contacting.</p><div class="btns"><a class="btn" href="https://github.com/streeter-phelps/Fundraising-Strategy-with-Predictive-Analytics/blob/main/Fundraising%20Strategy%20with%20Predictive%20Analytics.ipynb">Notebook on GitHub</a></div></div>
+<div class="wrap"><figure class="shot"><img src="../assets/img/fund-gains.webp" width="1500" height="937" alt="Curve showing that mailing the top-ranked half of prospects reaches 89% of donors"><figcaption>Share of donors reached as more prospects are mailed, on 1,201 held-out records.</figcaption></figure></div>
+<div class="wrap body"><div><section><h2>The question</h2><p>Each letter costs $2 and an average gift is about $14.50. Who should get one?</p></section>
+<section><h2>What I did</h2><ul><li>Explored 6,002 past prospects and removed overlapping income and giving variables.</li><li>Compared logistic regression, k-nearest neighbors and random forest to predict who donates.</li><li>Compared linear regression, k-nearest neighbors and a decision tree to predict the gift amount.</li><li>Combined both predictions into an expected profit for each of 2,007 new prospects, and ranked them.</li></ul></section>
+<section><h2>What I found</h2><ul><li>Random forest predicted donors best: ROC AUC 0.96 and 88% accuracy on held-out records.</li><li>Mailing the top-ranked half of those records would reach 89% of the donors.</li><li>Linear regression predicted gift size best, with a typical error of $1.37. It explained 54% of the variation.</li><li>Number of children, income band, region and home ownership mattered most to the donor model.</li></ul></section>
+<section><h2>Limits</h2><p>Half of the training records are donors, far more than the 10% response rate assumed for a real mailing. The notebook's profit estimate of about $5,500 does not adjust for that. With the adjustment, the list shrinks from 1,342 to 338 people and the expected profit to about $730. Mailing everyone would still lose money.</p></section>
+</div><aside><dl class="facts"><dt>Data</dt><dd>6,002 past prospects and 2,007 new ones, with giving history and neighborhood income</dd><dt>Tools</dt><dd>Python, pandas, scikit-learn, statsmodels</dd><dt>Methods</dt><dd>Random forest, linear regression, cross-validation, variance inflation factor, expected profit</dd></dl></aside></div>
+<div class="wrap gallery"><figure class="shot"><a href="../assets/img/fund-importance.webp"><img src="../assets/img/fund-importance.webp" width="1500" height="937" alt="Bar chart of the eight most important variables in the donor model, led by number of children" loading="lazy"></a><figcaption>What the donor model relied on most.</figcaption></figure>
+</div>
+<div class="wrap next"><a href="../index.html#data-projects">All projects</a><a href="floodwater-mapping.html">Next: Floodwater mapping and depth estimation</a></div>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>

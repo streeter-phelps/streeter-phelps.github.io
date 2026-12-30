@@ -81,7 +81,7 @@ ul{margin:0;padding-left:1.15em}li{margin-bottom:.45em;max-width:72ch}
 .research figure{margin:0}.research figcaption,.shot figcaption{font-size:15px;color:var(--soft);margin-top:10px}
 .research img{border-radius:6px}
 .sub{margin:0 0 16px}
-.certs{padding-top:0}
+#education p{margin-bottom:0}#education .school{margin:12px 0 10px;color:var(--soft)}
 .involve h2{margin-bottom:24px}.involve li{margin-bottom:.8em}
 .certlist{columns:2;column-gap:clamp(28px,5vw,72px);margin-bottom:48px}.certlist li{break-inside:avoid;margin-bottom:.7em}
 .certs h3+p{margin:8px 0 22px;color:var(--soft)}

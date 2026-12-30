@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geodatabase Topology for Eco-mobility | Hirendra Bista</title>
+<meta name="description" content="Geodatabase topology rules that check bicycle parking, cycle network and permit area data in Sydney, Australia.">
+<link rel="canonical" href="https://streeter-phelps.github.io/projects/geodatabase-topology.html">
+<meta property="og:title" content="Geodatabase Topology for Eco-mobility | Hirendra Bista">
+<meta property="og:description" content="Geodatabase topology rules that check bicycle parking, cycle network and permit area data in Sydney, Australia.">
+<meta property="og:image" content="https://streeter-phelps.github.io/assets/img/share.jpg">
+<meta property="og:url" content="https://streeter-phelps.github.io/projects/geodatabase-topology.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/vendor/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Hirendra Bista</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#skills">Skills</a>
+<a href="../index.html#contact">Contact</a>
+<a class="cv" href="../assets/Hirendra_Bista_Resume.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap phead"><a href="../index.html#projects">All projects</a><h1>Geodatabase Topology for Eco-mobility</h1><p class="lead">The map helps planners and analysts quickly review errors, apply corrections, and strengthen the city’s active transportation data.</p><div class="btns"><a class="btn" href="https://www.arcgis.com/home/item.html?id=55ecec53af8143a7ad8d438ff1fbe73e#overview">View on ArcGIS Online</a></div></div>
+<div class="wrap"><div class="live"><img src="../assets/img/sydney.webp" width="1440" height="900" alt="Geodatabase Topology for Eco-mobility web map, preview"><button class="btn main" type="button" data-src="https://www.arcgis.com/apps/mapviewer/index.html?webmap=55ecec53af8143a7ad8d438ff1fbe73e" data-title="Geodatabase Topology for Eco-mobility web map">Open the live map</button></div></div>
+<div class="wrap body"><div><section><h2>Why it matters</h2><p>By improving data quality, this work supports safer routes, better connectivity, and a more bike-friendly Sydney.</p></section>
+<section><h2>What I did</h2><ul><li>Built a topology for bicycle parking, cycle lanes and parking permit areas.</li><li>Ranked the layers by accuracy, so GPS points would not shift to match polygons digitized from a paper map.</li><li>Set rules that permit areas must not overlap, cycle lanes must not overlap themselves, and bicycle parking must sit inside a permitted area.</li><li>Added a car share layer in a different projection, with its own rule.</li><li>Exported the rules so other analysts can reuse them.</li></ul></section>
+<section><h2>What it found</h2><ul><li>Two bicycle parking points outside permitted areas, removed.</li><li>Two cycle lanes that overlapped themselves, fixed with Simplify.</li><li>One overlapping permit area, kept as a documented exception because the paper source could not confirm the right boundary.</li><li>Two misplaced car share points: one moved into a valid area and one kept as an exception.</li></ul></section>
+</div><aside><dl class="facts"><dt>Type</dt><dd>Guided practice, adapted from <a href="https://learn.arcgis.com/en/projects/use-geodatabase-topology-for-ecomobility/">Esri's eco-mobility tutorial</a></dd><dt>Study area</dt><dd>Sydney, Australia</dd><dt>Data</dt><dd>City of Sydney Data Hub: bicycle parking, cycle network, parking permit areas, car share bays</dd><dt>Tools</dt><dd>ArcGIS Pro, geodatabase topology, Error Inspector, ArcGIS Online</dd></dl></aside></div>
+<div class="wrap next"><a href="../index.html#projects">All projects</a><a href="floodwater-mapping.html">Next: Floodwater mapping and depth estimation</a></div>
+<script src="../assets/live.js" defer></script>
+</main>
+<section class="contact band" id="contact"><div class="wrap">
+<h2>Hiring for a GIS role?</h2>
+<p>I'm looking for GIS or geospatial analyst, technician, specialist and engineer roles. I'm based in Denton, TX, and open to relocation or remote work.</p>
+<a class="mail" href="mailto:hirenbista@gmail.com">hirenbista@gmail.com</a>
+<div class="btns"><a class="btn" href="../assets/Hirendra_Bista_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/hirenbista/">LinkedIn</a><a class="btn" href="https://github.com/streeter-phelps">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Hirendra Bista, GISP-E</div></footer>
+</body>
+</html>
